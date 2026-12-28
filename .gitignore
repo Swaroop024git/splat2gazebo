@@ -1,0 +1,36 @@
+# Python & virtual environment
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Sandboxed caches, temp files, and Gazebo runtime home
+sandbox/
+
+# Large input videos & generated reconstruction outputs
+data/*.mp4
+data/*.mov
+data/*.MOV
+data/*.mkv
+data/*.avi
+data/*.json
+outputs/
+
+# Large 3D assets if placed elsewhere
+*.ply
+*.pt
+*.pth
+*.glb
+*.stl
+*.obj
+*.db
+*.db-shm
+*.db-wal
+
+# Keep docs/assets GIFs and sample room model configs
+!assets/*.gif
+!assets/*.png
+!assets/*.jpg
+!models/sample_room/**
+!worlds/sample_room.sdf

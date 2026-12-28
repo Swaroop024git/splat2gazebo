@@ -1,0 +1,5 @@
+[project]
+name = "room-3dgs-sim"
+version = "0.1.0"
+description = "Sandboxed video -> 3D Gaussian Splatting -> Gazebo Harmonic room mapping simulation"
+requires-python = ">=3.10,<3.11"
